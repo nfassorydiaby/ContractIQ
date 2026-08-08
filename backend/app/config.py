@@ -6,6 +6,7 @@ class Settings(BaseSettings):
 
     app_name: str = "ContractIQ API"
     environment: str = "development"
+    database_url: str
 
 
 settings = Settings()
